@@ -153,4 +153,4 @@ See [`docs/REFERENCE_RESEARCH.md`](docs/REFERENCE_RESEARCH.md) for source-level 
 
 ## License
 
-MIT. See [`LICENSE`](LICENSE).
+New licensing for 2q9e-owned material is governed by the [2q9e Restricted AI Use License (RAUL-1.0)](LICENSE), a custom source-available license that excludes Anthropic-related use. Existing valid MIT grants and third-party licenses remain unaffected; the prior MIT text and notices are preserved in [LICENSES/MIT-PRIOR.txt](LICENSES/MIT-PRIOR.txt).

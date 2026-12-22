@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Local-first project notes, task management, and recovery for people and coding agents"
 readme = "README.md"
 requires-python = ">=3.10"
-license = "MIT"
+license = "LicenseRef-RAUL-1.0"
 authors = [{name = "Context Window Manager contributors"}]
 dependencies = []
 
